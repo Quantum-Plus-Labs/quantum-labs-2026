@@ -1,4 +1,4 @@
-# Lab 9 - BB84 on the Bench: the worked example of the kit manual, Chapter 6, per pulse (18 pulses)
+# Lab 12 - BB84 on the Bench: the worked example of the kit manual, Chapter 6, per pulse (18 pulses)
 # Source: Thorlabs, "EDU-QCRY1 Quantum Cryptography Demonstration Kit, User Manual",
 #   document MTN005660-D02, Rev D (2026-01-22), Chapter 6 "Examples":
 #   §6.1 Step 3 (p. 29), no Eve: alice_basis, alice_bit, bob_basis, bob_bit_no_eve;

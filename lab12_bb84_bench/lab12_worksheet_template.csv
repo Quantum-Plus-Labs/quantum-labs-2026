@@ -1,4 +1,4 @@
-# Lab 9 - BB84 on the Bench: worksheet template for one group (W2 = run 1, W3 = run 2)
+# Lab 12 - BB84 on the Bench: worksheet template for one group (W2 = run 1, W3 = run 2)
 # One row per pulse: run 1 (no Eve) pulses 1-70, then run 2 (with Eve) pulses 1-52.
 #   Run 1 fires pulses 53-70 only if S < 26 after 52 pulses (S = number of same-basis pulses);
 #   leave the rows of pulses you did not fire blank.

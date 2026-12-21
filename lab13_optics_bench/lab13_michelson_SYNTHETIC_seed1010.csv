@@ -1,4 +1,4 @@
-# Lab 10 - Quantum Optics on the Bench: SYNTHETIC heralded Michelson scan
+# Lab 13 - Quantum Optics on the Bench: SYNTHETIC heralded Michelson scan
 # SYNTHETIC - not a real bench run and not read off any figure; replace it with a real scan (same columns).
 # Scan settings of manual §9.7: mirror displacement x = 2000-18000 nm in 25 nm steps (641 points), dwell 0.3 s per point.
 # Rate model: R(x) = (R_TB / 2) (1 - V cos(4 pi x / lambda)), i.e. R_TB times the detector-side probability, with R_TB = N_TB / 20 s of manual Table 2 = 16234.4 Hz, the T&B rate that enters the Michelson,

@@ -1,11 +1,11 @@
-# Lab 9 - BB84 on the Bench: SYNTHETIC class data, 6 groups (G1-G6)
+# Lab 12 - BB84 on the Bench: SYNTHETIC class data, 6 groups (G1-G6)
 # SYNTHETIC — not a real bench run; replace with your class's data.
-# Drawn from the ideal bench model (declared deviation DEV-9.3: no loss, no noise, perfect alignment),
+# Drawn from the ideal bench model (declared deviation DEV-12.3: no loss, no noise, perfect alignment),
 #   one random stream numpy.random.default_rng(909): seed 909.
 # Run 1 (no Eve): 52 pulses, then extra pulses (up to 70) only while S < 26
 #   (S = number of same-basis pulses); 6 test bits at random same-basis positions.
 # Run 2 (intercept-resend Eve on every pulse): 52 pulses; every same-basis pulse is a test bit.
-# Codes as in lab9_worksheet_template.csv.
+# Codes as in lab12_worksheet_template.csv.
 group,run,pulse,eve_basis,alice_basis,alice_bit,bob_basis,bob_bit,test
 G1,1,1,,+,0,+,0,same
 G1,1,2,,+,1,x,0,
